@@ -277,7 +277,7 @@ This repository represents my work on a School Management System database projec
 
 ### 🔬 Research Interests
 
-📊 Data Analysis
+📊 Data Analysis • 🔬 Research
 <br>
 
 <a href="https://github.com/shahidazam2020-oss">
