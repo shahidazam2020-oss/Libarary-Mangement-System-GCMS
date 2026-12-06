@@ -279,7 +279,7 @@ This repository represents my work on a School Management System database projec
 
 📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
-`Artificial Intelligence` · `Machine Learning` · `Deep Learning`
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Healthcare AI` 
 
 ---
 <br>
