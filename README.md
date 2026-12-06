@@ -270,6 +270,7 @@ I am a Computer Science graduate with an interest in Artificial Intelligence, Ma
 This repository represents my work on a School Management System database project, demonstrating my interest in structured information management and database technologies.
 
 - 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
+- 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
 
 <br>
 
