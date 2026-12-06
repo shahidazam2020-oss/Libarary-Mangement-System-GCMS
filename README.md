@@ -349,3 +349,4 @@ If you intend to make the source and project available for reuse, consider addin
 
 <p align="center">
   Made with ❤️ for learning, experimentation, and continuous improvement.
+</p>
